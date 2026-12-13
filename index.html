@@ -259,6 +259,17 @@
     /* ---------- Contact ---------- */
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
     .contact-info p { color: var(--muted); margin-bottom: 20px; }
+    .contact-centered {
+      max-width: 460px;
+      margin: 0 auto;
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px 36px;
+      box-shadow: var(--shadow);
+    }
+    .contact-centered .contact-list { justify-items: start; display: inline-grid; margin: 0 auto; text-align: left; }
     .contact-list { list-style: none; display: grid; gap: 16px; }
     .contact-list li { display: flex; gap: 14px; align-items: center; }
     .contact-icon {
@@ -453,40 +464,23 @@
       <h2 class="section-title">Nehmt Kontakt mit uns auf</h2>
       <p class="section-intro">Habt ihr Fragen zu uns, zu Phiona oder zu unserem für 2027 geplanten Wurf? Wir – Katharina &amp; Laurin – freuen uns auf eure Nachricht.</p>
 
-      <div class="contact-grid">
-        <div class="contact-info">
-          <p>Am besten erreicht ihr uns per E-Mail oder über unsere Social-Media-Kanäle. Wir antworten so schnell wie möglich.</p>
-          <ul class="contact-list">
-            <li>
-              <div class="contact-icon">✉️</div>
-              <div><span>E-Mail</span><strong><a href="mailto:grimmbulls@protonmail.com">grimmbulls@protonmail.com</a></strong></div>
-            </li>
-            <li>
-              <div class="contact-icon">📍</div>
-              <div><span>Region</span><strong>Hanau, Hessen</strong></div>
-            </li>
-            <li>
-              <div class="contact-icon">📷</div>
-              <div><span>Instagram</span><strong><a href="https://www.instagram.com/grimmbulls/" target="_blank" rel="noopener">@grimmbulls</a></strong></div>
-            </li>
-          </ul>
-        </div>
-
-        <form onsubmit="event.preventDefault(); alert('Danke für eure Nachricht! (Dieses Formular ist noch ein Platzhalter – wir richten den Versand später ein.)'); this.reset();">
-          <div>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required />
-          </div>
-          <div>
-            <label for="email">E-Mail</label>
-            <input type="email" id="email" name="email" required />
-          </div>
-          <div>
-            <label for="message">Nachricht</label>
-            <textarea id="message" name="message" rows="4" required></textarea>
-          </div>
-          <button type="submit" class="btn">Nachricht senden</button>
-        </form>
+      <div class="contact-info contact-centered">
+        <p>Am besten erreicht ihr uns per E-Mail oder über Instagram. Wir antworten so schnell wie möglich.</p>
+        <ul class="contact-list">
+          <li>
+            <div class="contact-icon">✉️</div>
+            <div><span>E-Mail</span><strong><a href="mailto:grimmbulls@protonmail.com">grimmbulls@protonmail.com</a></strong></div>
+          </li>
+          <li>
+            <div class="contact-icon">📍</div>
+            <div><span>Region</span><strong>Hanau, Hessen</strong></div>
+          </li>
+          <li>
+            <div class="contact-icon">📷</div>
+            <div><span>Instagram</span><strong><a href="https://www.instagram.com/grimmbulls/" target="_blank" rel="noopener">@grimmbulls</a></strong></div>
+          </li>
+        </ul>
+        <a href="mailto:grimmbulls@protonmail.com" class="btn" style="margin-top: 28px;">E-Mail schreiben</a>
       </div>
     </div>
   </section>
@@ -494,9 +488,9 @@
   <!-- ===== Footer ===== -->
   <footer>
     <div class="container">
-      <div class="foot-brand">of the grimmbulls</div>
-      <p>Bullmastiff-Zucht · Zwingername beim VDH beantragt</p>
-      <p style="margin-top: 10px; opacity: 0.8;">© <span id="year"></span> of the grimmbulls · Mit ❤️ für den Bullmastiff</p>
+      <div class="foot-brand">Grimmbulls</div>
+      <p>Bullmastiff-Zucht · Offizieller Zwingername FCI · Mitglied beim CfM e.&nbsp;V.</p>
+      <p style="margin-top: 10px; opacity: 0.8;">© <span id="year"></span> Grimmbulls · Mit ❤️ für den Bullmastiff</p>
     </div>
   </footer>
 
